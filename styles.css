@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 Jervil Angelo De Leon. Reuse by written permission. See LICENSE for terms and prior grants. */
 @font-face {
   font-family: "Instrument Serif";
   src: url("assets/instrument-serif.woff2") format("woff2");
@@ -366,7 +367,8 @@ details[open] .chevron { margin-top: .19rem; transform: rotate(225deg); }
 .share img { width: min(100%, 192px); height: auto; margin-inline: auto; }
 .qr-links { display: flex; justify-content: center; flex-wrap: wrap; column-gap: 1rem; margin-top: .4rem; }
 .qr-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-size: .95rem; text-underline-offset: .2em; }
-.designer-credit { margin-top: 2.25rem; color: var(--muted); font-size: .875rem; }
+.designer-credit { margin-top: 2.25rem; color: #7e786f; font-size: .8125rem; }
+[data-theme="light"] .designer-credit { color: #756d63; }
 
 
 [data-enter] { animation: enter calc(680ms * var(--motion)) both; }
