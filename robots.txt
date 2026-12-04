@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://biblereadingguide.github.io/sitemap.xml
