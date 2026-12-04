@@ -45,6 +45,7 @@ Open `index.html` directly to read the guide. To preview the complete experience
 
 - **Original reading guide** by James Bryner Chu.
 - **Digital design and implementation** by Jervil Angelo De Leon.
+- **Original project repository:** [jervilangelo/bible-reading-for-common-people](https://github.com/jervilangelo/bible-reading-for-common-people).
 
 ## License and copyright
 
