@@ -50,4 +50,4 @@ Open `index.html` directly to read the guide. To preview the complete experience
 
 The website source is published for reference. For reuse of project-owned code or illustrations, request written permission from [the site maintainer](https://github.com/jervilangelo). See [LICENSE](LICENSE) for the terms and how they apply to earlier MIT-licensed copies.
 
-James Bryner Chu?s original writing and the original Notion QR artwork retain their separate rights. The typefaces are distributed under the SIL Open Font License. See the notices for [Instrument Serif](assets/instrument-serif-OFL.txt) and [Source Sans 3](assets/sourcesans3-OFL.txt).
+James Bryner Chu’s original writing and the original Notion QR artwork retain their separate rights. The typefaces are distributed under the SIL Open Font License. See the notices for [Instrument Serif](assets/instrument-serif-OFL.txt) and [Source Sans 3](assets/sourcesans3-OFL.txt).
