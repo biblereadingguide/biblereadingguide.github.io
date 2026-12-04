@@ -44,11 +44,10 @@ Open `index.html` directly to read the guide. To preview the complete experience
 ## Authorship and acknowledgments
 
 - **Original reading guide** by James Bryner Chu.
-- **Digital design and implementation** by Jervil Angelo De Leon.
 - **Original project repository:** [jervilangelo/bible-reading-for-common-people](https://github.com/jervilangelo/bible-reading-for-common-people).
 
 ## License and copyright
 
-The website source is published for reference. For reuse of project-owned code or illustrations, request written permission from [Jervil Angelo De Leon](https://github.com/jervilangelo). See [LICENSE](LICENSE) for the terms and how they apply to earlier MIT-licensed copies.
+The website source is published for reference. For reuse of project-owned code or illustrations, request written permission from [the site maintainer](https://github.com/jervilangelo). See [LICENSE](LICENSE) for the terms and how they apply to earlier MIT-licensed copies.
 
 James Bryner Chu?s original writing and the original Notion QR artwork retain their separate rights. The typefaces are distributed under the SIL Open Font License. See the notices for [Instrument Serif](assets/instrument-serif-OFL.txt) and [Source Sans 3](assets/sourcesans3-OFL.txt).

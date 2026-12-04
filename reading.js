@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 Jervil Angelo De Leon. Reuse by written permission. See LICENSE for terms and prior grants. */
+/* Copyright (c) 2026 the site maintainer. Reuse by written permission. See LICENSE for terms and prior grants. */
 const prompts = [...document.querySelectorAll(".prompt")];
 const notes = prompts.map((prompt) => prompt.querySelector("details"));
 const expand = document.querySelector(".expand-control");
